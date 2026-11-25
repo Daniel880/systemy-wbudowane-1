@@ -3,6 +3,7 @@
 #include <string>
 
 // Declare command functions (defined in commands/*_command.cpp)
+Command *createJanKowalskiCommand();
 // Add more declarations here for new students
 
 static void printAvailableCommands(const CommandRegistry &registry) {
@@ -16,6 +17,7 @@ int main(int argc, char *argv[]) {
   CommandRegistry &registry = CommandRegistry::getInstance();
 
   // Register all commands here - add new students below
+  registry.registerCommand("JanKowalski", createJanKowalskiCommand());
 
   if (argc < 2) {
     std::cout << "Usage: sw <StudentName>" << std::endl;
