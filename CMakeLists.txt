@@ -13,6 +13,7 @@ include_directories(${PROJECT_SOURCE_DIR}/include)
 # List all command files explicitly
 set(COMMAND_SOURCES
     commands/JanKowalski_command.cpp
+    commands/AnnaNowak_command.cpp
     # Add more command files here for new students
 )
 
