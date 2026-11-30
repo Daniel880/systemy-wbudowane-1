@@ -13,7 +13,7 @@ static void printAvailableCommands(const CommandRegistry &registry) {
     std::cout << "  " << pair.first << " - " << pair.second << std::endl;
   }
 }
-
+//super komentarz
 int main(int argc, char *argv[]) {
   CommandRegistry &registry = CommandRegistry::getInstance();
 
