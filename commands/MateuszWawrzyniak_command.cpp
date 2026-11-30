@@ -7,14 +7,24 @@ namespace { // the class is visible only in this file
 class MateuszWawrzyniakCommand : public Command {
 public:
   void execute() override {
-    std::cout << "=== Mateusz Wawrzyniak Command ===" << std::endl;
-    std::cout << "Wykonuje operacje dla Mateusz Wawrzyniak" << std::endl;
-    std::cout << "Student ID: 157339" << std::endl;
+    std::cout << "=== Mateusz Wawrzyniak Command ===\n";
+    std::cout << "Student ID: 157339\n";
+    std::cout << R"(
+         /\
+        /  \
+       |    |
+       | MW |
+       |    |
+      /|    |\
+     /_|____|_\
+        /  \
+       /____\
+    )" << "\n";
     std::cout << "==================================" << std::endl;
   }
 
   std::string getDescription() const override {
-    return "Opis komendy dla studenta Mateusz Wawrzyniak";
+    return "Rysuje rakiete Mateusza Wawrzyniaka";
   }
 };
 
