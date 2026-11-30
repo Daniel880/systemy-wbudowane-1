@@ -4,6 +4,7 @@
 
 // Declare command functions (defined in commands/*_command.cpp)
 Command *createJanKowalskiCommand();
+Command *createKamilSzczepaniakCommand();
 Command *createAnnaNowakCommand();
 // Add more declarations here for new students
 
@@ -19,7 +20,8 @@ int main(int argc, char *argv[]) {
 
   // Register all commands here - add new students below
   registry.registerCommand("JanKowalski", createJanKowalskiCommand());
-  registry.registerCommand("AnnaNowak", createAnnaNowakCommand());
+  registry.registerCommand("KamilSzczepaniak", createKamilSzczepaniakCommand());
+registry.registerCommand("AnnaNowak", createAnnaNowakCommand());
 
   if (argc < 2) {
     std::cout << "Usage: sw <StudentName>" << std::endl;
