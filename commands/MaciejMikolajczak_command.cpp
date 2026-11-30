@@ -10,12 +10,12 @@ public:
     std::cout << std::endl;
 
     std::cout << "       ______" << std::endl;
-    std::cout << "  ____/|_||_\\`.__" << std::endl;
-    std::cout << " (   _    _    _)" << std::endl;
-    std::cout << " =`-(_)--(_)--(_)-'" << std::endl;
+    std::cout << "  ____/|_||_\\`._" << std::endl;
+    std::cout << " (   _    _  _  _)" << std::endl;
+    std::cout << " =`-(_)-----(_)-'" << std::endl;
 
     std::cout << std::endl;
-    std::cout << "   Samochod Macieja!" << std::endl;
+    std::cout << "   Samochod" << std::endl;
     std::cout << "   Autor: Maciej Mikolajczak" << std::endl;
     std::cout << std::endl;
     std::cout << "==================================" << std::endl;
