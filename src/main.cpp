@@ -1,8 +1,10 @@
+
 #include "command.h"
 #include <iostream>
 #include <string>
 
 // Declare command functions (defined in commands/*_command.cpp)
+Command *createPatrykSzaroletaCommand();
 Command *createJanKowalskiCommand();
 Command *createAnnaNowakCommand();
 // Add more declarations here for new students
@@ -18,6 +20,7 @@ int main(int argc, char *argv[]) {
   CommandRegistry &registry = CommandRegistry::getInstance();
 
   // Register all commands here - add new students below
+  registry.registerCommand("PatrykSzaroleta", createPatrykSzaroletaCommand());
   registry.registerCommand("JanKowalski", createJanKowalskiCommand());
   registry.registerCommand("AnnaNowak", createAnnaNowakCommand());
 
