@@ -1,12 +1,11 @@
-
 #include "command.h"
 #include <iostream>
 #include <string>
 
 // Declare command functions (defined in commands/*_command.cpp)
-Command *createPatrykSzaroletaCommand();
 Command *createJanKowalskiCommand();
 Command *createAnnaNowakCommand();
+Command *createPatrykSzaroletaCommand();
 // Add more declarations here for new students
 
 static void printAvailableCommands(const CommandRegistry &registry) {
@@ -20,10 +19,9 @@ int main(int argc, char *argv[]) {
   CommandRegistry &registry = CommandRegistry::getInstance();
 
   // Register all commands here - add new students below
-  registry.registerCommand("PatrykSzaroleta", createPatrykSzaroletaCommand());
   registry.registerCommand("JanKowalski", createJanKowalskiCommand());
   registry.registerCommand("AnnaNowak", createAnnaNowakCommand());
-
+  registry.registerCommand("PatrykSzaroleta", createPatrykSzaroletaCommand());
   if (argc < 2) {
     std::cout << "Usage: sw <StudentName>" << std::endl;
     printAvailableCommands(registry);

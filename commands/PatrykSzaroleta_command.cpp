@@ -4,7 +4,7 @@
 namespace { // the class is visible only in this file
 
 // Command for PatrykSzaroleta
-class PiotrWisniewskiCommand : public Command {
+class PatrykSzaroletaCommand : public Command {
 public:
   void execute() override {
     std::cout << "=== Patryk Szaroleta Command ===" << std::endl;
@@ -16,14 +16,14 @@ public:
   }
 
   std::string getDescription() const override {
-    return "Opis komendy dla studenta Piotr Wisniewski";
+    return "Opis komendy dla studenta Patryk Szarolety";
   }
 };
 
 } // namespace
 
 // Returns the command instance - registered in main.cpp
-Command *createPiotrWisniewskiCommand() {
-  static PiotrWisniewskiCommand command;
+Command *createPatrykSzaroletaCommand() {
+  static PatrykSzaroletaCommand command;
   return &command;
 }
