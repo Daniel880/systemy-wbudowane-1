@@ -2,6 +2,13 @@
 #include <iostream>
 #include <string>
 
+
+// Na górze pliku, dodaj deklarację:
+Command *createKrzysztofRozyckiCommand();
+
+// W funkcji main(), dodaj rejestrację:
+registry.registerCommand("KR", createKrzysztofRozyckiCommand());
+
 // Declare command functions (defined in commands/*_command.cpp)
 Command *createJanKowalskiCommand();
 Command *createAnnaNowakCommand();

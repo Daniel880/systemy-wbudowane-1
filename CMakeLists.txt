@@ -23,3 +23,9 @@ add_executable(sw
     src/command.cpp
     ${COMMAND_SOURCES}
 )
+set(COMMAND_SOURCES
+    commands/JanKowalski_command.cpp
+    commands/AnnaNowak_command.cpp
+    commands/KrzysztofRozycki_command.cpp  # Dodaj tę linię
+    # Add more command files here for new students
+)
