@@ -6,8 +6,8 @@ namespace { // the class is visible only in this file
 class JanKowalskiCommand : public Command {
 public:
   void execute() override {
-    std::cout << "=== Jan Kowalski Command ===" << std::endl;
-    std::cout << "Rysunek Jana Kowalskiego:" << std::endl;
+    std::cout << "=== Patryk Szaroleta Command ===" << std::endl;
+    std::cout << "Rysunek Patryka Szarolety:" << std::endl;
 
     std::cout << "       *" << std::endl;
     std::cout << "      ***" << std::endl;
@@ -25,7 +25,7 @@ public:
   }
 
   std::string getDescription() const override {
-    return "Rysuje rysunek Jana Kowalskiego";
+    return "Rysuje rysunek Patryka Szarolety";
   }
 };
 
