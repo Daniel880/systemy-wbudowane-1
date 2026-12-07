@@ -4,6 +4,8 @@
 
 // Declare command functions (defined in commands/*_command.cpp)
 Command *createJanKowalskiCommand();
+Command *createJakubGrzelkaCommand();
+
 Command *createAnnaNowakCommand();
 // Add more declarations here for new students
 
@@ -18,7 +20,9 @@ int main(int argc, char *argv[]) {
   CommandRegistry &registry = CommandRegistry::getInstance();
 
   // Register all commands here - add new students below
-  registry.registerCommand("JanKowalski", createJanKowalskiCommand());
+registry.registerCommand("JakubGrzelka", createJakubGrzelkaCommand());
+  
+registry.registerCommand("JanKowalski", createJanKowalskiCommand());
   registry.registerCommand("AnnaNowak", createAnnaNowakCommand());
 
   if (argc < 2) {
