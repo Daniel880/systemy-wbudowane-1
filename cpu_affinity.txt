@@ -1,0 +1,41 @@
+Scenariusz 1: jeden proces, CPU 0:
+
+Count: 348513 | Time: 1.51253 s
+Count: 348513 | Time: 1.53423 s
+Count: 348513 | Time: 1.56436 s
+
+Scenariusz 2: dwa procesy, CPU 0 i CPU 1:
+
+terminal 1:
+Count: 348513 | Time: 1.51506 s
+Count: 348513 | Time: 1.54531 s
+Count: 348513 | Time: 1.3258 s
+
+terminal 2:
+Count: 348513 | Time: 1.52568 s
+Count: 348513 | Time: 1.51629 s
+Count: 348513 | Time: 1.51372 s
+
+Scenariusz 3: dwa procesy, ten sam CPU:
+
+terminal 1:
+Count: 348513 | Time: 3.02506 s
+Count: 348513 | Time: 3.02558 s
+Count: 348513 | Time: 3.03389 s
+
+terminal 2:
+
+Count: 348513 | Time: 3.23468 s
+Count: 348513 | Time: 3.01229 s
+Count: 348513 | Time: 3.45322 s
+
+
+
+ZADANIE 4:
+
+Nice A | Nice B | Czas A [s] | Czas B [s]
+0      | 0      | 3.23456    | 3.0213
+0      | 5      | 2.02324    | 6.2134
+0      | 10     | 1.67475    | 15.6326
+0      | 15     | 1.56432    | 27.1896
+0      | 19     | 1.53527    | 80.9242
