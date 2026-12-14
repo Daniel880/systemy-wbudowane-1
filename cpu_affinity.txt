@@ -1,0 +1,10 @@
+Eksperyment A - jeden proces
+CPU 0: 1.51500 s, 1.62958 s, 1.55599 s
+
+Eksperyment B - dwa procesy na roznych CPU
+CPU 0: 1.62348 s, 1.55926 s, 1.54253 s
+CPU 1: 1.66156 s, 1.55036 s, 1.54077 s
+
+Eksperyment C - dwa procesy na tym samym CPU
+Proces 1, CPU 0: 3.11255 s, 3.03492 s, 3.05900 s
+Proces 2, CPU 0: 3.12863 s, 3.04644 s, 3.04262 s
