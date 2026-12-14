@@ -1,0 +1,30 @@
+A:
+
+PID: 3006
+Count: 348513 | Time: 1.58342 s
+Count: 348513 | Time: 1.52944 s
+Count: 348513 | Time: 1.52525 s
+
+B:
+
+PID: 3007
+Count: 348513 | Time: 1.57976 s
+Count: 348513 | Time: 1.60685 s
+Count: 348513 | Time: 1.57451 s
+
+PID: 3008
+Count: 348513 | Time: 1.60249 s
+Count: 348513 | Time: 1.61052 s
+Count: 348513 | Time: 1.52268 s
+
+C:
+
+PID: 3009
+Count: 348513 | Time: 1.55663 s
+Count: 348513 | Time: 1.92582 s
+Count: 348513 | Time: 3.03087 s
+
+PID: 3010
+Count: 348513 | Time: 3.03898 s
+Count: 348513 | Time: 3.03398 s
+Count: 348513 | Time: 3.13898 s
