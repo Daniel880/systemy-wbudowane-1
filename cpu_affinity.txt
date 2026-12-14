@@ -1,0 +1,38 @@
+Eksperyment A
+
+PID: 3017
+Count: 348513 | Time: 1.51785 s
+Count: 348513 | Time: 1.5274 s
+Count: 348513 | Time: 1.5201 s
+
+Eksperyment B
+
+1
+PID: 3018
+Count: 348513 | Time: 1.53217 s
+Count: 348513 | Time: 1.58691 s
+Count: 348513 | Time: 1.53355 s
+Count: 348513 | Time: 1.54425 s
+
+2
+Count: 348513 | Time: 1.5204 s
+Count: 348513 | Time: 1.57777 s
+Count: 348513 | Time: 1.52232 s
+Count: 348513 | Time: 1.53489 s
+
+Eksperyment C
+
+PID: 3020
+Count: 348513 | Time: 3.0506 s
+Count: 348513 | Time: 3.03308 s
+Count: 348513 | Time: 3.08011 s
+
+PID: 3021
+Count: 348513 | Time: 3.05719 s
+Count: 348513 | Time: 3.02814 s
+Count: 348513 | Time: 3.07801 s
+
+
+
+
+
