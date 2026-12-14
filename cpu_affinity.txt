@@ -1,0 +1,14 @@
+Jeden proces:
+1.56744 s
+1.5728 s
+1.54011 s
+
+Dwa procesy/rozne logiczne CPU:
+1.54262 s
+1.63367 s
+1.55482 s
+
+Dwa procesy/to samo logiczne CPU:
+3.08664 s
+3.07683 s
+3.06229 s
