@@ -2,6 +2,7 @@
 #include <iostream>
 #include <chrono>
 #include <unistd.h>
+#include <signal.h>
 
 namespace { // the class is visible only in this file
 bool isPrime(int n) {
@@ -15,12 +16,26 @@ bool isPrime(int n) {
 
     return true;
 }
+volatile sig_atomic_t running = 1;
+
+void signalHandler(int) {
+    running = 0;
+}
 class PatrykKrawczykCommand : public Command {
 public:
   void execute() override {
+    running = 1;
+
+    struct sigaction action{};
+
+    action.sa_handler = signalHandler;
+    sigemptyset(&action.sa_mask);
+    action.sa_flags = 0;
+
+    sigaction(SIGINT, &action, nullptr);
     std::cout << "PID: " << getpid() << std::endl;
 
-    while (true) {
+    while (running) {
         auto start = std::chrono::steady_clock::now();
 
         int count = 0;
@@ -39,6 +54,8 @@ public:
                   << " | Time: " << seconds
                   << " s" << std::endl;
     }
+    std::cout << "Program zakonczony poprawnie."
+          << std::endl;
   }
 
   std::string getDescription() const override {
