@@ -1,0 +1,13 @@
+Scenariusz 1: jeden proces
+CPU: 0
+Proces 1 (CPU 0): 1.53407 s, 1.51213 s, 1.52321 s
+
+Scenariusz 2: dwa procesy na roznych logicznych CPU
+CPU: 0 i 1
+Proces 1 (CPU 0): 1.51762 s, 1.51731 s, 1.52013 s
+Proces 2 (CPU 1): 1.53106 s, 1.51794 s, 1.51815 s
+
+Scenariusz 3: dwa procesy na tym samym logicznym CPU
+CPU: 0 i 0 (oba na CPU 0)
+Proces 1 (CPU 0): 3.13729 s, 3.05743 s, 3.04015 s
+Proces 2 (CPU 0): 3.10621 s, 3.04143 s, 3.03087 s
