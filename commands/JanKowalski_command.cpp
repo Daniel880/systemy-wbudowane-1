@@ -1,38 +1,60 @@
 #include "command.h"
 #include <iostream>
+#include <chrono>
+#include <unistd.h>
+#include <string>
 
 namespace { // the class is visible only in this file
 
+bool isPrime(int n) {
+    if (n < 2)
+        return false;
+
+    for (int i = 2; i * i <= n; ++i) {
+        if (n % i == 0)
+            return false;
+    }
+
+    return true;
+}
+
 class JanKowalskiCommand : public Command {
 public:
-  void execute() override {
-    std::cout << "=== Jan Kowalski Command ===" << std::endl;
-    std::cout << "Rysunek Jana Kowalskiego:" << std::endl;
+    void execute() override {
+        std::cout << "PID: " << getpid() << std::endl;
 
-    std::cout << "       *" << std::endl;
-    std::cout << "      ***" << std::endl;
-    std::cout << "     *****" << std::endl;
-    std::cout << "    *******" << std::endl;
-    std::cout << "   *********" << std::endl;
-    std::cout << "  ***********" << std::endl;
-    std::cout << " *************" << std::endl;
-    std::cout << "    |     |" << std::endl;
-    std::cout << "    |  _  |" << std::endl;
-    std::cout << "    | |_| |" << std::endl;
-    std::cout << "    |_____|" << std::endl;
+        while (true) {
+            auto start = std::chrono::steady_clock::now();
 
-    std::cout << "\n=============================" << std::endl;
-  }
+            int count = 0;
 
-  std::string getDescription() const override {
-    return "Rysuje rysunek Jana Kowalskiego";
-  }
-};
+            for (int n = 2; n <= 5000000; ++n) {
+                if (isPrime(n))
+                    ++count;
+            }
 
-} // namespace
+            auto end = std::chrono::steady_clock::now();
+
+            double seconds =
+                std::chrono::duration<double>(end - start).count();
+
+            std::cout << "Count: " << count
+                      << " | Time: " << seconds
+                      << " s" << std::endl;
+        }
+    }
+
+    std::string getDescription() const override {
+        return "Rysuje rysunek Jana Kowalskiego";
+    }
+
+}; // zamknięcie klasy
+
+} // zamknięcie namespace
 
 // Returns the command instance - registered in main.cpp
 Command *createJanKowalskiCommand() {
-  static JanKowalskiCommand command;
-  return &command;
+    static JanKowalskiCommand command;
+    return &command;
 }
+

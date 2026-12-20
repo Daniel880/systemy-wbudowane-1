@@ -1,0 +1,12 @@
+PID: 3072 CPU 0
+Count: 348513 | Time: 0.923979 s
+Count: 348513 | Time: 0.940873 s
+Count: 348513 | Time: 0.949542 s
+PID: 3077 CPU 0 i 1
+Count: 348513 | Time: 1.82873 s
+Count: 348513 | Time: 1.8305 s
+Count: 348513 | Time: 1.82279 s
+PID: 3079 CPU 0 i 0
+Count: 348513 | Time: 1.85146 s
+Count: 348513 | Time: 1.86472 s
+Count: 348513 | Time: 1.88789 s
