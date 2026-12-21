@@ -1,0 +1,31 @@
+Eksperyment A
+
+root@9344612b4394:/systemy-wbudowane-1/build# taskset -c 0 ./sw MikolajNowicki
+PID: 3346
+Count: 348513 | Time: 1.51217 s
+Count: 348513 | Time: 1.51306 s
+Count: 348513 | Time: 1.59503 s
+
+Eksperyment B
+
+Count: 348513 | Time: 1.51298 s
+Count: 348513 | Time: 1.51523 s
+Count: 348513 | Time: 1.51627 s
+
+Count: 348513 | Time: 1.5521 s
+Count: 348513 | Time: 1.52148 s
+Count: 348513 | Time: 1.51662 s
+
+Eksperyment C
+
+Count: 348513 | Time: 3.14568 s
+Count: 348513 | Time: 3.03453 s
+Count: 348513 | Time: 3.0316 s
+
+Count: 348513 | Time: 3.02722 s
+Count: 348513 | Time: 3.21255 s
+Count: 348513 | Time: 3.02146 s
+
+
+
+
