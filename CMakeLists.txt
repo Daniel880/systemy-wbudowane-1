@@ -24,3 +24,5 @@ add_executable(sw
     src/command.cpp
     ${COMMAND_SOURCES}
 )
+target_compile_options(sw PRIVATE -O2)
+

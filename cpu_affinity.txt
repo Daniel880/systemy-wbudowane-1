@@ -1,0 +1,28 @@
+Jeden proces
+
+Terminal_1 CPU_0
+1.56936
+1.52255
+1.5125
+
+Dwa procesy na roznych logicznych CPU
+
+Terminal_1 CPU_0
+1.51365
+1.51509
+1.51095
+Terminal_2 CPU_1
+1.51443
+1.51703
+1.51186
+
+Dwa procesy na tym samym logicznym CPU
+
+Terminal_1 CPU_0
+3.09704
+3.02415
+3.03054
+Terminal_2 CPU_0
+3.03264
+3.03295
+3.11428
