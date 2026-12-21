@@ -1,0 +1,30 @@
+EKSPERYMENT A
+TERMINAL 1
+CPU 0
+Count: 348513 | Time: 1.25096 s
+Count: 348513 | Time: 1.29618 s
+Count: 348513 | Time: 1.29623 s
+
+EKSPERYMENT B
+TERMINAL 1
+CPU 0
+Count: 348513 | Time: 1.24947 s
+Count: 348513 | Time: 1.2993 s
+Count: 348513 | Time: 1.4547 s
+TERMINAL 2
+CPU 1
+Count: 348513 | Time: 1.45371 s
+Count: 348513 | Time: 1.47844 s
+Count: 348513 | Time: 1.54027 s
+
+EKSPERYMENT C
+TERMINAL 1
+CPU 0
+Count: 348513 | Time: 2.42212 s
+Count: 348513 | Time: 2.39843 s
+Count: 348513 | Time: 2.42007 s
+TERMINAL 2
+CPU 0
+Count: 348513 | Time: 2.76416 s
+Count: 348513 | Time: 2.49594 s
+Count: 348513 | Time: 2.38911 s
