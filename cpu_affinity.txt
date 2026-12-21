@@ -1,0 +1,41 @@
+Zadanie 3. Przypisanie procesów do CPU
+Autor: Mateusz Dziadek
+Wszystkie czasy podano w sekundach.
+
+Eksperyment A - jeden proces
+Polecenie: taskset -c 0 ./sw MateuszDziadek
+
+Proces 1 (PID 3055), CPU 0
+  Cykl 1: 0.93037 s
+  Cykl 2: 0.937611 s
+  Cykl 3: 0.946105 s
+
+Eksperyment B - dwa procesy na różnych logicznych CPU
+Polecenia: taskset -c 0 ./sw MateuszDziadek
+           taskset -c 1 ./sw MateuszDziadek
+
+Proces 1 (PID 3056), CPU 0
+  Cykl 1: 1.07739 s
+  Cykl 2: 1.06676 s
+  Cykl 3: 1.03513 s
+
+Proces 2 (PID 3057), CPU 1
+  Cykl 1: 1.13052 s
+  Cykl 2: 1.04575 s
+  Cykl 3: 1.10326 s
+
+Eksperyment C - dwa procesy na tym samym logicznym CPU
+Polecenie w obu terminalach: taskset -c 0 ./sw MateuszDziadek
+
+Proces 1 (PID 3058), CPU 0
+  Cykl 1: 1.84963 s
+  Cykl 2: 1.86721 s
+  Cykl 3: 1.87828 s
+
+Proces 2 (PID 3059), CPU 0
+  Cykl 1: 1.83754 s
+  Cykl 2: 1.86351 s
+  Cykl 3: 1.87608 s
+
+Uwaga: w eksperymentach B i C pominięto pierwszy cykl procesu 1,
+ponieważ proces 2 mógł jeszcze wtedy nie działać.
