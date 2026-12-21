@@ -1,0 +1,40 @@
+Eksperyment A - CPU 0
+root@cf277cff5501:/systemy-wbudowane-1/build# taskset -c 0 ./sw JakubGrzelka
+PID: 3045
+Count: 348513 | Time: 1.51221 s
+Count: 348513 | Time: 1.51283 s
+Count: 348513 | Time: 1.58759 s
+
+
+Eksperyment B
+
+Terminal 1: CPU 0
+root@cf277cff5501:/systemy-wbudowane-1/build# taskset -c 0 ./sw JakubGrzelka
+PID: 3048
+Count: 348513 | Time: 1.57465 s
+Count: 348513 | Time: 1.51964 s
+Count: 348513 | Time: 1.53217 s
+
+Terminal 2:CPU 1
+root@cf277cff5501:/systemy-wbudowane-1/build# taskset -c 1 ./sw JakubGrzelka
+PID: 3049
+Count: 348513 | Time: 1.521 s
+Count: 348513 | Time: 1.51885 s
+Count: 348513 | Time: 1.52024 s
+
+
+Eksperyment C
+
+Terminal 1:CPU 0
+root@cf277cff5501:/systemy-wbudowane-1/build# taskset -c 0 ./sw JakubGrzelka
+PID: 3051
+Count: 348513 | Time: 3.02728 s
+Count: 348513 | Time: 3.10169 s
+Count: 348513 | Time: 3.0423 s
+
+Terminal 2:CPU 0
+root@cf277cff5501:/systemy-wbudowane-1/build# taskset -c 0 ./sw JakubGrzelka
+PID: 3050
+Count: 348513 | Time: 2.08476 s
+Count: 348513 | Time: 3.03052 s
+Count: 348513 | Time: 3.06817 s
