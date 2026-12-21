@@ -1,0 +1,30 @@
+A
+
+PID: 3078	CPU0
+Count: 348513 | Time: 1.52728 s
+Count: 348513 | Time: 1.51257 s
+Count: 348513 | Time: 1.51591 s
+
+B
+
+PID: 3081	CPU0
+Count: 348513 | Time: 1.52049 s
+Count: 348513 | Time: 1.51574 s
+Count: 348513 | Time: 1.70627 s
+
+PID: 3082	CPU1
+Count: 348513 | Time: 1.52204 s
+Count: 348513 | Time: 1.69446 s
+Count: 348513 | Time: 1.52364 s
+
+C
+
+PID: 3083	CPU0
+Count: 348513 | Time: 3.08948 s
+Count: 348513 | Time: 3.04783 s
+Count: 348513 | Time: 3.03125 s
+
+PID: 3084	CPU0
+Count: 348513 | Time: 3.10665 s
+Count: 348513 | Time: 3.02452 s
+Count: 348513 | Time: 3.10939 s
