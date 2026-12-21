@@ -1,0 +1,17 @@
+EKSPERYMENT A - czasy trzech pierszych cykli obliczeniowych:
+CPU 0
+Time: 1.51842 s
+Time: 1.5123 s
+Time: 1.51286 s
+
+EKSPERYMENT B - czasy trzech cykli podczas działania dwóch procesów na różnych logicznych CPU
+CPU 0			CPU 1
+Time: 1.51559 s		Time: 1.51965 s
+Time: 1.51392 s		Time: 1.51747 s
+Time: 1.51629 s		Time: 1.51524 s
+
+EKSPERYMENT C - czasy trzech cykli podczas działania dwóch procesów na tym samym logicznym CPU
+CPU 0			CPU 0
+Time: 3.04698 s		Time: 3.04508 s
+Time: 3.03983 s		Time: 3.04756 s
+Time: 3.03128 s		Time: 3.03191 s
