@@ -1,0 +1,30 @@
+Eksperyment A
+Count: 348513 | Time: 1.51106 s
+Count: 348513 | Time: 1.56795 s
+Count: 348513 | Time: 1.52985 s
+
+Eksperyment B
+root@681329c4828f:/systemy-wbudowane-1/build# taskset -c 0 ./sw AgataOlszewska
+PID: 3009
+Count: 348513 | Time: 1.5121 s
+Count: 348513 | Time: 1.51782 s
+Count: 348513 | Time: 1.52213 s
+
+root@681329c4828f:/systemy-wbudowane-1/build# taskset -c 1 ./sw AgataOlszewska
+PID: 3010
+Count: 348513 | Time: 1.59761 s
+Count: 348513 | Time: 1.52889 s
+Count: 348513 | Time: 1.62363 s
+
+Eksperyment C
+root@681329c4828f:/systemy-wbudowane-1/build# taskset -c 0 ./sw AgataOlszewska
+PID: 3012
+Count: 348513 | Time: 3.04345 s
+Count: 348513 | Time: 3.13629 s
+Count: 348513 | Time: 3.02603 s
+
+root@681329c4828f:/systemy-wbudowane-1/build# taskset -c 0 ./sw AgataOlszewska
+PID: 3011
+Count: 348513 | Time: 2.80425 s
+Count: 348513 | Time: 3.0809 s
+Count: 348513 | Time: 3.04854 s
